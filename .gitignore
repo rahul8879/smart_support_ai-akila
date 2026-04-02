@@ -1,0 +1,7 @@
+chroma_db/
+venv312/
+.env
+__pycache__/
+.vscode
+frontend/node_modules/
+frontend/dist/
